@@ -1,0 +1,10 @@
+[project]
+name = "lunar-new-year-extremes"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "lunardate>=0.2.0",
+    "pytest>=9.0",
+    "ruff>=0.15.1",
+]
