@@ -4,6 +4,9 @@ Find the earliest and latest Gregorian dates for the lunar new year.
 
 Note: limited to Gregorian years 1900-2099, the range supported by the `lunardate` package.
 
+Created in support of the [WRAL-TV story on the 2026 Lunar New Year](https://www.wral.com/news/local/lunar-new-year-feb-2026/
+)
+
 ## Overview
 
 `lunar.py` provides a small helper `get_lunar_new_year(year)` which returns the Gregorian `datetime.date` for the lunar new year (lunar month=1, day=1). The module also includes a small CLI to query a single year or an inclusive year range.
